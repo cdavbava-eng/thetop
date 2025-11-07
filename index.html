@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>ازياء القمة</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #fff;
+  }
+
+  /* أعلى الصفحة: شعار واسم */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: #222;
+    border-bottom: 2px solid #4dd0e1;
+  }
+
+  .header img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .header a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    transition: transform 0.2s;
+  }
+
+  .header a:hover {
+    transform: scale(1.1);
+  }
+
+  /* روابط التطبيقات في الوسط */
+  .linked {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .linked a {
+    text-decoration: none;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 220px;
+    justify-content: center;
+    font-size: 18px;
+    transition: transform 0.1s, box-shadow 0.3s;
+    background-size: 200% 200%;
+  }
+
+  .linked a:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 10px rgba(0,0,0,0.3) inset;
+  }
+
+  /* تدرجات متحركة */
+  @keyframes gradientAnim {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+  }
+
+  .linked a.whatsapp {
+    background: linear-gradient(45deg, #25D366, #128C7E, #25D366, #128C7E);
+    animation: gradientAnim 3s ease infinite;
+  }
+  .linked a.instagram {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5, #feda75);
+    animation: gradientAnim 4s ease infinite;
+  }
+  .linked a.facebook {
+    background: linear-gradient(45deg, #1877F2, #00a2ff, #1877F2);
+    animation: gradientAnim 3s ease infinite;
+  }
+  .linked a.telegram {
+    background: linear-gradient(45deg, #0088cc, #33cfff, #0088cc);
+    animation: gradientAnim 3s ease infinite;
+  }
+  .linked a.tiktok {
+    background: linear-gradient(45deg, #69C9D0, #EE1D52, #010101, #69C9D0);
+    animation: gradientAnim 4s ease infinite;
+  }
+
+  .linked img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .linked a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,255,255,0.3);
+  }
+
+  /* الفوتر أسفل الصفحة */
+  footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+    border-top: 2px solid #4dd0e1;
+    font-size: 14px;
+  }
+
+  footer a {
+    color: #25D366;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+
+<!-- الأعلى: شعار + اسم + رابط انستغرام -->
+<div class="header">
+  <a href="https://www.instagram.com/a1kma2?igsh=bHR3cHN3dmZ4MXM1" target="_blank">
+    ازيــــــــــــــــاء القــــــــــــــــمة
+  </a>
+</div>
+
+<!-- وسط الصفحة: روابط التطبيقات -->
+<div class="linked">
+    <h1>تابعنا </h1>
+  <a href="https://www.instagram.com/a1kma2/" class="instagram" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="انستغرام">
+     انستغرام
+  </a>
+  <a href="https://www.instagram.com/a1kma1/" class="instagram" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="انستغرام">
+    انستغرام2
+  </a>
+  <a href="https://www.facebook.com/A1kma2/#" class="facebook" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" alt="فيسبوك">
+    فيسبوك
+  </a>
+  <a href="https://www.facebook.com/A1kma1/#" class="facebook" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" alt="فيسبوك">
+    فيسبوك2
+  </a>
+  <a href="https://t.me/a1kma2" class="telegram" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/telegram-app.png" alt="تليجرام">
+    تليجرام
+  </a>
+  <a href="https://www.tiktok.com/@a1kma2" class="tiktok" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/tiktok--v1.png" alt="تيك توك">
+    تيك توك
+  </a>
+</div>
+<!-- أسفل الصفحة: حقوق الطبع والنشر + واتساب -->
+<footer>
+  © 2025 حقوق الطبع والنشر - ازياء القمة <br>
+  للاستفسار: <a href="https://wa.me/07882671239" target="_blank">واتساب</a>
+</footer>
+
+</body>
+</html>
